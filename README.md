@@ -2,7 +2,7 @@
 
 > "I just wanted to push my code. Why is there a merge conflict, a detached HEAD,
 > 3 stashes I don't remember, my sensitive files are gone, and nobody told me about bisect?"
-> — Every developer, multiple times a week.
+> Every developer, multiple times a week.
 
 ---
 
